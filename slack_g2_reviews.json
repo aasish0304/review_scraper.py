@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Great product for daily use",
+    "review": "We have been using slack for several months and it has significantly improved team productivity.",
+    "date": "2024-02-10",
+    "rating": "5",
+    "reviewer": "Verified User",
+    "source": "g2",
+    "mock_data": true
+  },
+  {
+    "title": "Good value for money",
+    "review": "slack offers solid features, easy onboarding, and responsive customer support.",
+    "date": "2024-03-05",
+    "rating": "4",
+    "reviewer": "Business User",
+    "source": "g2",
+    "mock_data": true
+  }
+]
